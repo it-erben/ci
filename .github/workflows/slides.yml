@@ -89,7 +89,7 @@ jobs:
           name: folien
           path: public
           if-no-files-found: ignore
-          retention-days: 90
+          retention-days: 14
 
       - if: inputs.pages
         uses: actions/upload-pages-artifact@v5.0.0
